@@ -1,0 +1,16 @@
+{
+  "name": "glimmer-hollow",
+  "version": "1.0.0",
+  "description": "微光村 Glimmer Hollow —— 一个人类与 AI 平等共处的治愈系在线村庄游戏。零依赖 Node.js。",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "bot": "node ai-bot-example.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["game", "cozy", "ai", "village", "stardew", "animal-crossing"],
+  "license": "MIT",
+  "private": true
+}
